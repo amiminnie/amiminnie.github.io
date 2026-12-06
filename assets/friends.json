@@ -1,28 +1,5 @@
 [
     {
-        "name": "Saad",
-        "avatar": "https://cdn.discordapp.com/avatars/843354685556654110/a3e02e72541d3a3112d58960aaa0eae4.webp?size=1024",
-        "description": "Arch user btw",
-        "hoverBackground": "https://miwcmqwhudshgetmrmhf.supabase.co/storage/v1/object/public/blog-assets/1781678057769-banner-blur.png",
-        "links": [
-            {
-                "icon": "<i class='bi bi-globe2'></i>",
-                "url": "#https://s4qc.github.io",
-                "label": "Website"
-            },
-            {
-                "icon": "<i class='bi bi-twitter'></i>",
-                "url": "https://x.com/devs4qc",
-                "label": "Twitter"
-            },
-            {
-                "icon": "<i class='bi bi-mortarboard'></i>",
-                "url": "#https://ioqm.in/",
-                "label": "MATHS"
-            }
-        ]
-    },
-    {
         "name": "Shizu",
         "avatar": "https://cdn.discordapp.com/avatars/1100263587756384316/c4bd08c66ff89f80f1b42f5473a8ec27.webp?size=1024",
         "decoration": "https://cdn.discordapp.com/media/v1/collectibles-shop/1306330662990643252/animated",
